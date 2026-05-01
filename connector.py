@@ -5,7 +5,7 @@ def connect():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="22222222",
+        password="root",
         database="hotel_shift_management"
     )
 
